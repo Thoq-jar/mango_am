@@ -1,4 +1,4 @@
-# Mpu
+# Mango Abstract Machine
 
 This is mostly a joke project (named after my cat) so don't expect anything special.
 

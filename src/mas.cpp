@@ -31,7 +31,7 @@ std::optional<std::int64_t> mpu::mas::parse_value(std::string_view value) {
 	if(base != 10) {
 		value.remove_prefix(2);
 	} else if(value.starts_with('0') && value.find_first_not_of('0') != std::string_view::npos) {
-		return std::nullopt; // python rejects "010"
+		return std::nullopt;
 	}
 
 	std::uint64_t magnitude = 0;

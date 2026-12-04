@@ -1,0 +1,7 @@
+li 34, %ra
+li 10, %rb
+
+addi 35, %ra
+
+outn null, %ra
+outc null, %rb

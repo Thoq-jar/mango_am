@@ -1,0 +1,19 @@
+# 109 101 111 119 10
+# m   e   o   w   \n
+
+# load all into registers
+li 109, %ra
+li 101, %rb
+li 111, %rc
+li 119, %rd
+li 10, %re
+
+# print out the registers as char (hence the c in outc)
+outc null, %ra
+outc null, %rb
+outc null, %rc
+outc null, %rd
+outc null, %re
+
+# exit with code 0
+halt 0, null

@@ -63,6 +63,10 @@ std::optional<std::array<std::uint32_t, 3>> mpu::mas::parse_line(std::string_vie
 	const auto value_text = strip(operands.substr(0, comma));
 	const auto register_text = strip(operands.substr(comma + 1));
 
+	if(!register_text.starts_with('%') && register_text != "null") {
+		return std::nullopt;
+	}
+
 	const auto opcode = find_opcode(line.substr(0, space));
 	const auto register_value = parse_value(register_text);
 	const auto value = parse_value(value_text);
